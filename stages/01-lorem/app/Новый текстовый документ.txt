@@ -1,1 +1,0 @@
-curl.exe -X POST "http://localhost/predict" -H "Content-Type: application/json" -d '{\"pclass\": 3, \"sex\": \"male\", \"age\": 22.0, \"sibsp\": 1, \"parch\": 0, \"embarked\": \"C\"}'
